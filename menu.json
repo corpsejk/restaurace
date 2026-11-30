@@ -1,38 +1,114 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T08:16:09Z",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T05:15:59Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-11-29",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
-    },
-    {
-      "restaurant": "Holešovická Kozlovna",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "soups": [
         {
-          "name": "Zelňačka s paprikovou klobásou",
+          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, TĚSTOVINOVÁ RÝŽE",
           "price": 49,
-          "allergens": "1,3,7",
+          "allergens": "1a,7,3,9",
+          "note": null
+        },
+        {
+          "name": "BUŘTGULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
+          "price": 55,
+          "allergens": "1a,7,9",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "Pečená vepřová krkovice na černém pivu od Kozla, červené zelí,  houskové knedlíky",
+          "name": "NÁŠ BRAMBOROVÝ KNEDLÍK PLNĚNÝ TRHANÝM KACHNÍM MASEM, ČERVENÉ ZELÍ, CIBULKA NA SÁDLE",
           "price_single": 195,
-          "price_menu": 230,
+          "price_menu": 225,
+          "allergens": "1a,3,7,10",
+          "note": null
+        },
+        {
+          "name": "HOVĚZÍ VAŘENÉ, KOPROVÁ OMÁČKA, VAŘENÉ VEJCE, HOUSKOVÝ KNEDLÍK/PEČENÝ BABY BRAMBOR",
+          "price_single": 205,
+          "price_menu": 235,
+          "allergens": "7,1a,3,9,10,12",
+          "note": null
+        },
+        {
+          "name": "VAŘENÉ VEJCE, KOPROVÁ OMÁČKA, VAŘENÉ VEJCE, HOUSKOVÝ KNEDLÍK/PEČENÝ BABY BRAMBOR",
+          "price_single": 165,
+          "price_menu": 195,
+          "allergens": "1a,7,3,4",
+          "note": null
+        },
+        {
+          "name": "KUŘECÍ MEDAILONKY, PARMAZÁNOVÁ OMÁČKA, KROKETY/JASMÍNOVÁ RÝŽE",
+          "price_single": 195,
+          "price_menu": null,
+          "allergens": "1a,3,7",
+          "note": null
+        },
+        {
+          "name": "SMAŽENÝ KVĚTÁK, VAŘENÝ BRAMBOR, TATARSKÁ OMÁČKA",
+          "price_single": 185,
+          "price_menu": null,
+          "allergens": "1a,3,7",
+          "note": null
+        }
+      ],
+      "status": "fresh"
+    },
+    {
+      "restaurant": "Holešovická Kozlovna",
+      "date": "2026-11-30",
+      "soups": [
+        {
+          "name": "Česnečka se šunkou, sýrem a chlebovými krutóny",
+          "price": 49,
           "allergens": "1,3,7",
           "note": null
         },
         {
-          "name": "Trhané krůtí stehno na paprice, těstoviny",
+          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
+          "price": 49,
+          "allergens": "1,3,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "Vepřové výpečky s listovým špenátem s česnekem a smetanou, bramborové knedlíky",
           "price_single": 195,
           "price_menu": 230,
           "allergens": "1,3,7,9",
+          "note": null
+        },
+        {
+          "name": "Pikantní kuřecí nudličky se zeleninou a žampióny, jasmínová rýže",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,9",
+          "note": null
+        },
+        {
+          "name": "Smažený květák, vařené brambory, tatarská omáčka",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7,10",
+          "note": null
+        },
+        {
+          "name": "Bryndzové halušky se slaninou, křupavá cibulka, pažitka",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7",
+          "note": null
+        },
+        {
+          "name": "Kuřecí steak ,,Florida\" zapečený šunkou, sýrem a broskví, krokety, tatarská omáčka, masová šťáva, trhané saláty",
+          "price_single": 215,
+          "price_menu": null,
+          "allergens": "1,3,7,9,10",
           "note": null
         }
       ],
