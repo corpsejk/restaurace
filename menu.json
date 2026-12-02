@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01T07:59:41Z",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T05:16:03Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "soups": [
         {
           "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, TĚSTOVINOVÁ RÝŽE",
           "price": 49,
-          "allergens": "1a,7,9,12,3",
+          "allergens": "1a,7,3,9",
           "note": null
         },
         {
-          "name": "DÝŇOVÝ KRÉM SE SMETANOU A OPRAŽENÝMI DÝŇOVÝMI SEMÍNKY",
+          "name": "BORŠČ SE ZAKYSANOU SMETANOU",
           "price": 49,
-          "allergens": "1a,7",
+          "allergens": "1a,7,9",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "HOLANDSKÝ ŘÍZEK, BRAMBOROVÁ KAŠE, SALÁTEK Z ČERVENÉHO ZELÍ A CELERU S CITRONOVOU ŠŤÁVOU",
+          "name": "BIFTEČKY Z MLETÉHO MASA (čedar, pečené papriky, červená cibule), BBQ OMÁČKA, PEČENÝ BRAMBOR, SALÁTEK COLESLAW",
           "price_single": 190,
           "price_menu": 220,
-          "allergens": "7,1a,12,3,10",
+          "allergens": "1a,3,7,10",
           "note": null
         },
         {
-          "name": "ROZLÍTANÝ HOVĚZÍ PTÁČEK Z FALEŠNÉ SVÍČKOVÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "name": "STROGANOV Z VEPŘOVÉ PANENKY, JASMÍNOVÁ RÝŽE/HRANOLKY",
+          "price_single": 190,
+          "price_menu": 220,
+          "allergens": "7,1a,3,9,10,12",
+          "note": null
+        },
+        {
+          "name": "GRILOVANÉ KUŘECÍ PRSO, BRAMBOROVÉ GNOCCHI, DÝŇOVÁ OMÁČKA, SÝR PECORINO ROMANO",
           "price_single": 195,
-          "price_menu": 225,
-          "allergens": "1a,7,3,9,10,12",
+          "price_menu": null,
+          "allergens": "1a,7,3",
           "note": null
         },
         {
-          "name": "FILÍROVANÁ VEPŘOVÁ PANENKA, RESTOVANÉ ZELENÉ FAZOLKY S ANGLICKOU SLANINOU, HRANOLKY, STUDENÁ ČESNEKOVÁ OMÁČKA",
-          "price_single": 200,
+          "name": "HOVĚZÍ NUDLIČKY NA ŽAMPIONECH, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 195,
           "price_menu": null,
-          "allergens": "7,12",
-          "note": null
-        },
-        {
-          "name": "FARMÁŘSKÝ SALÁT S GRILOVANÝMI KUŘECÍMI KOUSKY, PEČENÝ BRAMBOR, ZELENÉ FAZOLKY, KUKUŘICE, SÁZENÉ VEJCE, MEDOVO-HOŘČIČNÝ DRESINK",
-          "price_single": 185,
-          "price_menu": null,
-          "allergens": "7,12,3,10",
+          "allergens": "1a,3,7",
           "note": null
         }
       ],
@@ -53,59 +53,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-01",
-      "soups": [
-        {
-          "name": "Italská tomatová s bazalkou a kapkou smetany",
-          "price": 49,
-          "allergens": "1,7,9",
-          "note": null
-        },
-        {
-          "name": "Kuřecí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Vídeňská roštěná, hranolky, silná masová šťáva, tatarská omáčka",
-          "price_single": 219,
-          "price_menu": 255,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        },
-        {
-          "name": "Drůbeží rizoto se zeleninou, sypané sýrem Gouda, nakládaná okurka",
-          "price_single": 185,
-          "price_menu": 220,
-          "allergens": "7",
-          "note": null
-        },
-        {
-          "name": "Pečená vepřová žebra BBQ, americké brambory, hořčice, fermentovaná zelenina",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,10",
-          "note": null
-        },
-        {
-          "name": "Grilovaný filet z norského lososa, wasabi-bramborové pyré, restovaný Pak Choi salát, opečený citron",
-          "price_single": 215,
-          "price_menu": 250,
-          "allergens": "4,7",
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak ,,Florida\" zapečený šunkou, sýrem a broskví, krokety, tatarská omáčka, masová šťáva, trhané saláty",
-          "price_single": 215,
-          "price_menu": null,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-02",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
