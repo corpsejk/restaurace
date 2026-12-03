@@ -1,51 +1,44 @@
 {
-  "date": "2026-12-02",
-  "updated_at": "2026-12-02T07:45:57Z",
+  "date": "2026-12-03",
+  "updated_at": "2026-12-03T05:16:08Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "soups": [
         {
           "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, TĚSTOVINOVÁ RÝŽE",
           "price": 49,
-          "allergens": "1a,7,3,9",
+          "allergens": "1a,7,9,12,3",
           "note": null
         },
         {
-          "name": "BORŠČ SE ZAKYSANOU SMETANOU",
+          "name": "ČOČKOVÁ S PÁRKEM",
           "price": 49,
-          "allergens": "1a,7,9",
+          "allergens": "1a,7",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "BIFTEČKY Z MLETÉHO MASA (čedar, pečené papriky, červená cibule), BBQ OMÁČKA, PEČENÝ BRAMBOR, SALÁTEK COLESLAW",
+          "name": "SMAŽENÉ RYBÍ FILÉ (tilápie nilská), BRAMBOROVÁ KAŠE, ZELNÝ SALÁTEK, CITRON",
           "price_single": 190,
           "price_menu": 220,
-          "allergens": "1a,3,7,10",
+          "allergens": "7,1a,12,3,10,4",
           "note": null
         },
         {
-          "name": "STROGANOV Z VEPŘOVÉ PANENKY, JASMÍNOVÁ RÝŽE/HRANOLKY",
-          "price_single": 190,
-          "price_menu": 220,
-          "allergens": "7,1a,3,9,10,12",
+          "name": "HOVĚZÍ PEČENÉ S RAJSKOU OMÁČKOU, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 205,
+          "price_menu": 235,
+          "allergens": "1a,7,3,9",
           "note": null
         },
         {
-          "name": "GRILOVANÉ KUŘECÍ PRSO, BRAMBOROVÉ GNOCCHI, DÝŇOVÁ OMÁČKA, SÝR PECORINO ROMANO",
+          "name": "KACHNÍ ROLÁDA S JABLEČNOU NÁDIVKOU, VARIACE ZELÍ, BRAMBOROVÉ ŠPALÍČKY",
           "price_single": 195,
           "price_menu": null,
-          "allergens": "1a,7,3",
-          "note": null
-        },
-        {
-          "name": "HOVĚZÍ NUDLIČKY NA ŽAMPIONECH, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
-          "price_single": 195,
-          "price_menu": null,
-          "allergens": "1a,3,7",
+          "allergens": "7,12,1a,3,9",
           "note": null
         }
       ],
@@ -53,10 +46,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "soups": [
         {
-          "name": "Fazolová s uzeninou",
+          "name": "Gulášová s brambory",
           "price": 49,
           "allergens": "1,9",
           "note": null
@@ -70,31 +63,31 @@
       ],
       "main_dishes": [
         {
-          "name": "Svíčková na smetaně, houskové knedlíky, brusinky",
-          "price_single": 209,
-          "price_menu": 245,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        },
-        {
-          "name": "Vepřový steak zapečený ve smetanových bramborách s cibulí a sýrem Gran moravia, rukola",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "3,7",
-          "note": null
-        },
-        {
-          "name": "Špagety aglio ollio s restovanými krevetami",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,4",
-          "note": null
-        },
-        {
-          "name": "Mix gril (krůtí prsa a vepřová panenka) se smetanovou omáčkou s barevným pepřem, fazolky na slanině, pečené grenaille",
+          "name": "Vepřová líčka na červeném víně, bramborová kaše, restované perlové cibulky se slaninou a žampióny",
           "price_single": 205,
           "price_menu": 240,
-          "allergens": "1,7",
+          "allergens": "1,7,9",
+          "note": null
+        },
+        {
+          "name": "Řecké biftečky plněné sýrem halloumi, ledový salát s rajčaty a červenou cibulkou, opečené brambory, pita chléb, tzatziki",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,3,7",
+          "note": null
+        },
+        {
+          "name": "Krůtí nudličky na červeném curry se zeleninou a kokosovým mlékem, jasmínová rýže",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,4,7,9",
+          "note": null
+        },
+        {
+          "name": "Smažené řízečky z vepřové panenky s tradičním bramborovým salátem, citrón",
+          "price_single": 199,
+          "price_menu": 235,
+          "allergens": "1,3,7,9,10",
           "note": null
         },
         {
