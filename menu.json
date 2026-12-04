@@ -1,44 +1,51 @@
 {
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T05:16:08Z",
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T05:16:43Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "soups": [
         {
           "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, TĚSTOVINOVÁ RÝŽE",
           "price": 49,
-          "allergens": "1a,7,9,12,3",
+          "allergens": "1a,7,3,9",
           "note": null
         },
         {
-          "name": "ČOČKOVÁ S PÁRKEM",
+          "name": "TOMATOVÁ S BAZALKOU A PARMAZÁNEM",
           "price": 49,
-          "allergens": "1a,7",
+          "allergens": "1a,7,9",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "SMAŽENÉ RYBÍ FILÉ (tilápie nilská), BRAMBOROVÁ KAŠE, ZELNÝ SALÁTEK, CITRON",
+          "name": "SMAŽENÉ KUŘECÍ ŘÍZEČKY, BRAMBOROVÝ SALÁT, CITRON",
+          "price_single": 195,
+          "price_menu": 225,
+          "allergens": "1a,3,7,10,9,12",
+          "note": null
+        },
+        {
+          "name": "QUESADILLA S PIKANTNÍM TRHANÝM VEPŘOVÝM MASEM (čedar, kukuřice), HRANOLKY, JALAPEŇO DIP",
           "price_single": 190,
           "price_menu": 220,
-          "allergens": "7,1a,12,3,10,4",
+          "allergens": "7,1a,3,10,12",
           "note": null
         },
         {
-          "name": "HOVĚZÍ PEČENÉ S RAJSKOU OMÁČKOU, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
-          "price_single": 205,
-          "price_menu": 235,
-          "allergens": "1a,7,3,9",
-          "note": null
-        },
-        {
-          "name": "KACHNÍ ROLÁDA S JABLEČNOU NÁDIVKOU, VARIACE ZELÍ, BRAMBOROVÉ ŠPALÍČKY",
+          "name": "HOVĚZÍ GULÁŠ, ČERVENÁ CIBULE, FEFERONKA, HOUSKOVÝ KNEDLÍK/KOLÍNKA",
           "price_single": 195,
           "price_menu": null,
-          "allergens": "7,12,1a,3,9",
+          "allergens": "1a,7,3,12",
+          "note": null
+        },
+        {
+          "name": "KOUSKY KUŘECÍCH PRSOU NA PAPRICE, HOUSKOVÝ KNEDLÍK/KOLÍNKA",
+          "price_single": 190,
+          "price_menu": null,
+          "allergens": "1a,3,7",
           "note": null
         }
       ],
@@ -46,59 +53,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-03",
-      "soups": [
-        {
-          "name": "Gulášová s brambory",
-          "price": 49,
-          "allergens": "1,9",
-          "note": null
-        },
-        {
-          "name": "Kuřecí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Vepřová líčka na červeném víně, bramborová kaše, restované perlové cibulky se slaninou a žampióny",
-          "price_single": 205,
-          "price_menu": 240,
-          "allergens": "1,7,9",
-          "note": null
-        },
-        {
-          "name": "Řecké biftečky plněné sýrem halloumi, ledový salát s rajčaty a červenou cibulkou, opečené brambory, pita chléb, tzatziki",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3,7",
-          "note": null
-        },
-        {
-          "name": "Krůtí nudličky na červeném curry se zeleninou a kokosovým mlékem, jasmínová rýže",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,4,7,9",
-          "note": null
-        },
-        {
-          "name": "Smažené řízečky z vepřové panenky s tradičním bramborovým salátem, citrón",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak ,,Florida\" zapečený šunkou, sýrem a broskví, krokety, tatarská omáčka, masová šťáva, trhané saláty",
-          "price_single": 215,
-          "price_menu": null,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-04",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
