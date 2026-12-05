@@ -1,106 +1,44 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T07:59:57Z",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T05:15:57Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-04",
-      "soups": [
-        {
-          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, TĚSTOVINOVÁ RÝŽE",
-          "price": 49,
-          "allergens": "1a,7,3,9",
-          "note": null
-        },
-        {
-          "name": "TOMATOVÁ S BAZALKOU A PARMAZÁNEM",
-          "price": 49,
-          "allergens": "1a,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "SMAŽENÉ KUŘECÍ ŘÍZEČKY, BRAMBOROVÝ SALÁT, CITRON",
-          "price_single": 195,
-          "price_menu": 225,
-          "allergens": "1a,3,7,10,9,12",
-          "note": null
-        },
-        {
-          "name": "QUESADILLA S PIKANTNÍM TRHANÝM VEPŘOVÝM MASEM (čedar, kukuřice), HRANOLKY, JALAPEŇO DIP",
-          "price_single": 190,
-          "price_menu": 220,
-          "allergens": "7,1a,3,10,12",
-          "note": null
-        },
-        {
-          "name": "HOVĚZÍ GULÁŠ, ČERVENÁ CIBULE, FEFERONKA, HOUSKOVÝ KNEDLÍK/KOLÍNKA",
-          "price_single": 195,
-          "price_menu": null,
-          "allergens": "1a,7,3,12",
-          "note": null
-        },
-        {
-          "name": "KOUSKY KUŘECÍCH PRSOU NA PAPRICE, HOUSKOVÝ KNEDLÍK/KOLÍNKA",
-          "price_single": 190,
-          "price_menu": null,
-          "allergens": "1a,3,7",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-05",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "soups": [
         {
           "name": "Špenátový krém s krutony",
           "price": 49,
           "allergens": "1,7",
           "note": null
-        },
-        {
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "Hovězí stroganoff, jasmínová rýže",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,7,9",
-          "note": null
-        },
-        {
-          "name": "Skotské vejce-vařené vejce obalené mletým masem smažené v trojbalu, bramborová kaše, okurkový salátek",
+          "name": "Vepřový steak zapečený ve smetanových bramborách s cibulí a sýrem Gran moravia, rukola",
           "price_single": 195,
           "price_menu": 230,
-          "allergens": "1,3,7,10",
+          "allergens": "3,7",
           "note": null
         },
         {
-          "name": "Lasagne ,,BOLOGNESE\", sýrová omáčka, rukola",
+          "name": "Řecké biftečky plněné sýrem halloumi, ledový salát s rajčaty a červenou cibulkou, opečené brambory, pita chléb, tzatziki",
           "price_single": 195,
           "price_menu": 230,
           "allergens": "1,3,7",
           "note": null
         },
         {
-          "name": "Drůbeží rizoto se zeleninou, sypané sýrem Gouda, nakládaná okurka (7) (omezený počet)",
-          "price_single": 185,
-          "price_menu": 220,
-          "allergens": null,
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak ,,Florida\" zapečený šunkou, sýrem a broskví, krokety, tatarská omáčka, masová šťáva, trhané saláty",
-          "price_single": 215,
-          "price_menu": null,
+          "name": "Smažené řízečky z vepřové panenky s tradičním bramborovým salátem, citrón",
+          "price_single": 199,
+          "price_menu": 235,
           "allergens": "1,3,7,9,10",
           "note": null
         }
