@@ -1,13 +1,41 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T05:15:57Z",
+  "updated_at": "2026-12-05T09:16:10Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
       "date": "2026-12-05",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
+      "soups": [
+        {
+          "name": "TOMATOVÁ S BAZALKOU A PARMAZÁNEM",
+          "price": 49,
+          "allergens": "1a,7,9",
+          "note": null
+        },
+        {
+          "name": "ČOČKOVÁ S PÁRKEM",
+          "price": 49,
+          "allergens": "1a,7",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, BRAMBOROVÝ SALÁT, CITRON",
+          "price_single": 195,
+          "price_menu": null,
+          "allergens": "7,1a,12,3,10,4",
+          "note": null
+        },
+        {
+          "name": "KOUSKY KUŘECÍCH PRSOU NA PAPRICE, HOUSKOVÝ KNEDLÍK",
+          "price_single": 185,
+          "price_menu": null,
+          "allergens": "1a,7,3,9",
+          "note": null
+        }
+      ],
+      "status": "fresh"
     },
     {
       "restaurant": "Holešovická Kozlovna",
