@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-07",
-  "updated_at": "2026-12-07T07:46:17Z",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T05:16:26Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "soups": [
         {
           "name": "KUŘECÍ VÝVAR S MASEM A ZELENINOU, VLASOVÉ NUDLE",
           "price": 49,
-          "allergens": "1a,7,3,9",
+          "allergens": "1a,7,9",
           "note": null
         },
         {
-          "name": "GULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
-          "price": 55,
-          "allergens": "1a,7,9",
+          "name": "KULAJDA S VEJCEM A BRAMOBREM, KOPR",
+          "price": 49,
+          "allergens": "1a,7",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "FILÍROVANÁ VEPŘOVÁ PANENKA, SÝROVÁ OMÁČKA, AMERICKÝ BRAMBOR, TRHANÉ LISTY SALÁTŮ",
-          "price_single": 200,
-          "price_menu": 230,
-          "allergens": "1a,3,7",
-          "note": null
-        },
-        {
-          "name": "KUŘECÍ GYROS V PITA CHLEBU, TZATZIKI, LEDOVÝ SALÁT S RAJČATY, MEDOVO HOŘČIČNÝ DRESINK",
+          "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, ZELNÝ SALÁTEK S MRKVÍ",
           "price_single": 190,
           "price_menu": 220,
-          "allergens": "7,1a,3,10,12",
+          "allergens": "7,1a,12,3,10",
           "note": null
         },
         {
-          "name": "HOVĚZÍ PEČENĚ PO BURGUNDSKU, BRAMBOROVÁ KAŠE, JARNÍ CIBULKA",
-          "price_single": 200,
-          "price_menu": null,
-          "allergens": "1a,7,3,12,9",
+          "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 205,
+          "price_menu": 235,
+          "allergens": "1a,7,3,9,10,12",
           "note": null
         },
         {
-          "name": "SRBSKÉ KRŮTÍ RIZOTO, STROUHANÝ SÝR, KYSELÁ OKURKA",
-          "price_single": 185,
+          "name": "KUŘECÍ STEAK, OMÁČKA Z RŮŽOVÉHO PEPŘE, PEČENÉ BRAMBORY SE SÝREM PARMAZÁNOVÉHO TYPU",
+          "price_single": 195,
           "price_menu": null,
-          "allergens": "7,10,12",
+          "allergens": "1a,7",
+          "note": null
+        },
+        {
+          "name": "ČOČKA NA KYSELO, OPEČENÁ KLOBÁSA, SÁZENÉ VEJCE, CIBULKA NA SÁDLE, KYSELÁ OKURKA,",
+          "price_single": 180,
+          "price_menu": null,
+          "allergens": "1a,3,7,10,12",
           "note": null
         }
       ],
@@ -53,59 +53,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-07",
-      "soups": [
-        {
-          "name": "Bramborový krém s řapíkatým celerem",
-          "price": 49,
-          "allergens": "1,7,9",
-          "note": null
-        },
-        {
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Pikantní vepřový guláš s cibulkou, bramborové placky",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,7,9",
-          "note": null
-        },
-        {
-          "name": "Dušené telecí játra na slanině, jasmínová rýže",
-          "price_single": 189,
-          "price_menu": 225,
-          "allergens": "1,9",
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak na grilu, zeleninový kuskus, rozmarýnová omáčka, variace trhaných salátú",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,9",
-          "note": null
-        },
-        {
-          "name": "Smažený sedlčanský Hermelín, vařené brambory, tatarská omáčka",
-          "price_single": 189,
-          "price_menu": 225,
-          "allergens": "1,3,7,10",
-          "note": null
-        },
-        {
-          "name": "Burrito plněné hovězím ragů, rýží, fazolemi, kukuřicí a čedarem, hranolky, aioli z pečeného česneku",
-          "price_single": 215,
-          "price_menu": null,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-08",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
