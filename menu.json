@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T05:16:05Z",
+  "updated_at": "2026-12-09T07:16:02Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -41,8 +41,8 @@
           "note": null
         },
         {
-          "name": "SELSKÁ PEČENÁ VEPŘOVÁ KRKOVICE, ŠPENÁT, VARIACE BRAMBOROVÉHO A HOUSKOVÉHO KNEDLÍKU",
-          "price_single": 190,
+          "name": "KANČÍ SELSKÁ PEČENĚ, ŠPENÁT, VARIACE BRAMBOROVÉHO A HOUSKOVÉHO KNEDLÍKU",
+          "price_single": 195,
           "price_menu": null,
           "allergens": "1a,7,3,12,9",
           "note": null
