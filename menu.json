@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T05:16:12Z",
+  "updated_at": "2026-12-13T08:16:11Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -12,9 +12,38 @@
     {
       "restaurant": "Holešovická Kozlovna",
       "date": "2026-12-13",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
+      "soups": [
+        {
+          "name": "Krkonošské kyselo",
+          "price": 49,
+          "allergens": "1,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "Uzená krkovice s křenovou omáčkou, houskové knedlíky",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,3,7,9",
+          "note": null
+        },
+        {
+          "name": "Pečené kuřecí stehno, zeleninové ragů se smetanou, jasmínová rýže, šťáva z výpeku",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,7,9",
+          "note": null
+        },
+        {
+          "name": "Burrito plněné hovězím ragů, rýží, fazolemi, kukuřicí a čedarem, hranolky, dijonská mayo",
+          "price_single": 215,
+          "price_menu": 250,
+          "allergens": "1,3,7,9,10",
+          "note": null
+        }
+      ],
+      "status": "fresh"
     }
   ]
 }
