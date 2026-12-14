@@ -1,45 +1,107 @@
 {
-  "date": "2026-12-13",
-  "updated_at": "2026-12-13T08:16:11Z",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T05:16:03Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-13",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
-    },
-    {
-      "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "soups": [
         {
-          "name": "Krkonošské kyselo",
+          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, VLASOVÉ NUDLE",
           "price": 49,
-          "allergens": "1,7,9",
+          "allergens": "1a,7,9",
+          "note": null
+        },
+        {
+          "name": "HRACHOVÁ S KLOBÁSOU",
+          "price": 49,
+          "allergens": "1a,7",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "Uzená krkovice s křenovou omáčkou, houskové knedlíky",
+          "name": "DANČÍ GULÁŠ NA JALOVCI, HOUSKOVÝ KNEDLÍK/BRAMBORÁKOVÉ KROKETY",
           "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3,7,9",
+          "price_menu": 225,
+          "allergens": "7,1a,12,3,10,9",
           "note": null
         },
         {
-          "name": "Pečené kuřecí stehno, zeleninové ragů se smetanou, jasmínová rýže, šťáva z výpeku",
+          "name": "KUŘECÍ STEAK, GORGONZOLOVÁ OMÁČKA, TRHANÉ LISTY SALÁTŮ S PESTEM, PEČENÉ BRAMBORY GRENAILLE/JASMÍNOVÁ RÝŽE",
           "price_single": 195,
-          "price_menu": 230,
+          "price_menu": 235,
+          "allergens": "1a,7,12",
+          "note": null
+        },
+        {
+          "name": "KRŮTÍ VÝPEČKY NA ROZMARÝNU, ČERVENÉ ZELÍ, VARIACE BRAMBOROVÉHO A HOUSKOVÉHO KNEDLÍKU",
+          "price_single": 195,
+          "price_menu": null,
+          "allergens": "1a,7,3,10,12,9",
+          "note": null
+        },
+        {
+          "name": "FARMÁŘSKÝ SALÁT S GRILOVANÝM KACHNÍM PRSEM (trhané listy salátů, pečené brambory, hrášek, baby mrkev, medový dresink)",
+          "price_single": 195,
+          "price_menu": null,
+          "allergens": "3,7,10,12",
+          "note": null
+        }
+      ],
+      "status": "fresh"
+    },
+    {
+      "restaurant": "Holešovická Kozlovna",
+      "date": "2026-12-14",
+      "soups": [
+        {
+          "name": "Krémová drůbeží se zeleninou",
+          "price": 49,
           "allergens": "1,7,9",
           "note": null
         },
         {
-          "name": "Burrito plněné hovězím ragů, rýží, fazolemi, kukuřicí a čedarem, hranolky, dijonská mayo",
-          "price_single": 215,
-          "price_menu": 250,
-          "allergens": "1,3,7,9,10",
+          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
+          "price": 49,
+          "allergens": "1,3,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "Cikánská hovězí pečeně s jasmínovou rýží",
+          "price_single": 205,
+          "price_menu": 240,
+          "allergens": "1,9",
+          "note": null
+        },
+        {
+          "name": "Penne s kuřecími nudličkami, listový špenát s česnekem a smetanou, gran moravia",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7",
+          "note": null
+        },
+        {
+          "name": "Smažený holandský řízek, bramborová kaše, rajčatový salát",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7",
+          "note": null
+        },
+        {
+          "name": "Čočka na kyselo, grilované bavorské klobásky, smažená cibulka, sázené vejce, nakládaná okurka",
+          "price_single": 185,
+          "price_menu": 220,
+          "allergens": "1,3,10",
+          "note": null
+        },
+        {
+          "name": "Grilovaná vepřová panenka plněná čedarem a jalapeňos, restovaná kukuřice se slaninou, americké brambory, tymiánová omáčka",
+          "price_single": 229,
+          "price_menu": null,
+          "allergens": "1,7",
           "note": null
         }
       ],
