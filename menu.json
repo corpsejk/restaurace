@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated_at": "2026-12-15T05:16:15Z",
+  "updated_at": "2026-12-15T07:59:48Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -54,9 +54,58 @@
     {
       "restaurant": "Holešovická Kozlovna",
       "date": "2026-12-15",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
+      "soups": [
+        {
+          "name": "Šumavská bramboračka",
+          "price": 49,
+          "allergens": "1,9",
+          "note": null
+        },
+        {
+          "name": "Kuřecí vývar s masem, zeleninou a nudlemi",
+          "price": 49,
+          "allergens": "1,3,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "Španělský ptáček z hovězí roštěné, jasmínová rýže",
+          "price_single": 215,
+          "price_menu": 250,
+          "allergens": "1,3,9,10",
+          "note": null
+        },
+        {
+          "name": "Kachní prso sous vide, udon nudle se zeleninou julienne a teryaki omáčkou",
+          "price_single": 199,
+          "price_menu": 235,
+          "allergens": "1,4,6",
+          "note": null
+        },
+        {
+          "name": "Pečená kuřecí roláda plněná citrónovou nádivkou, šťáva z výpeku, šťouchané brambory s cibulkou, okurkový salátek s koprem a zakysanou smetanou",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7",
+          "note": null
+        },
+        {
+          "name": "Smažený sýr se šunkou, vařené brambory s pažitkou, tatarská omáčka",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,3,7,10",
+          "note": null
+        },
+        {
+          "name": "Grilovaná vepřová panenka plněná čedarem a jalapeňos, restovaná kukuřice se slaninou, americké brambory, tymiánová omáčka",
+          "price_single": 229,
+          "price_menu": null,
+          "allergens": "1,7",
+          "note": null
+        }
+      ],
+      "status": "fresh"
     }
   ]
 }
