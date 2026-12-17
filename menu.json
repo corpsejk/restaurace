@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T05:15:56Z",
+  "updated_at": "2026-12-17T07:59:43Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -47,9 +47,58 @@
     {
       "restaurant": "Holešovická Kozlovna",
       "date": "2026-12-17",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
+      "soups": [
+        {
+          "name": "Frankfurtská s párkem",
+          "price": 49,
+          "allergens": "1,7,9",
+          "note": null
+        },
+        {
+          "name": "Kuřecí vývar s masem, zeleninou a nudlemi",
+          "price": 49,
+          "allergens": "1,3,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "Pivovarský hovězí guláš s čerstvým křenem, houskové knedlíky",
+          "price_single": 199,
+          "price_menu": 235,
+          "allergens": "1,3,7,9",
+          "note": null
+        },
+        {
+          "name": "Šafránové rizoto s grilovanými kousky ryb a krevetami, rukola, petrželkový olej, opečený citrón",
+          "price_single": 205,
+          "price_menu": 240,
+          "allergens": "4,7",
+          "note": null
+        },
+        {
+          "name": "Smažený kuřecí Cordon bleu ( šunka, sýr ementál), bramborová kaše, salát Coleslaw",
+          "price_single": 195,
+          "price_menu": 230,
+          "allergens": "1,3,7,10",
+          "note": null
+        },
+        {
+          "name": "Quesadilla s trhaným kuřecím masem, červenou cibulí, paprikou a čedarem, pažitkový zákys, variace trhaných salátů",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,7",
+          "note": null
+        },
+        {
+          "name": "Grilovaná vepřová panenka plněná čedarem a jalapeňos, restovaná kukuřice se slaninou, americké brambory, tymiánová omáčka",
+          "price_single": 229,
+          "price_menu": null,
+          "allergens": "1,7",
+          "note": null
+        }
+      ],
+      "status": "fresh"
     }
   ]
 }
