@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T07:59:39Z",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T05:15:56Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "soups": [
         {
           "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, VLASOVÉ NUDLE",
@@ -13,46 +13,32 @@
           "note": null
         },
         {
-          "name": "DÝŇOVÁ SE SMETANOU",
-          "price": 49,
-          "allergens": "1a,7",
+          "name": "GULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
+          "price": 55,
+          "allergens": "1a,3,7,9",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "SMAŽENÉ KUŘECÍ CORDON BLEU, BRAMBOROVÁ KAŠE, TRHANÉ LISTY SALÁTŮ S ČERVENOU ŘEPOU A MEDOVÝM DRESINKEM",
+          "name": "GRILOVANÝ KUŘECÍ STEAK, OMÁČKA TIKKA MASALA S KORIANDREM, JASMÍNOVÁ RÝŽE",
           "price_single": 195,
           "price_menu": 225,
-          "allergens": "7,1a,12,3,10",
+          "allergens": "1a,3,7,12,10,6,8,11",
           "note": null
         },
         {
-          "name": "ZNOJEMSKÁ HOVĚZÍ PEČENĚ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
-          "price_single": 205,
-          "price_menu": 235,
-          "allergens": "1a,7,12,3,9,10",
+          "name": "DLOUZE PEČENÁ VEPŘOVÁ KRKOVICE V BBQ OMÁČCE, PEČENÁ BRAMBORA NA SOLI S ČERSTVÝM SÝREM A BYLINKAMI, SALÁTEK COLESLAW",
+          "price_single": 190,
+          "price_menu": 220,
+          "allergens": "7,1a,12,3,9",
           "note": null
         },
         {
-          "name": "GRILOVANÉ KUŘECÍ MEDAILONKY, ČERSTVÉ ŠPAGETY ALLA PUTTANESCA (tomatová omáčka, olivy, chilli, česnek, parmská šunka, sýr parmazánového typu)",
-          "price_single": 195,
+          "name": "SANDWICH S HOVĚZÍM ROASTBEEFEM (čedar, americké okurky, dijonská majonéza), HRANOLKY, TATARSKÁ OMÁČKA",
+          "price_single": 210,
           "price_menu": null,
-          "allergens": "1a,7,3,12",
-          "note": null
-        },
-        {
-          "name": "ČERSTVÉ ŠPAGETY ALLA PUTTANESCA (tomatová omáčka, olivy, chilli, česnek, parmská šunka, sýr parmazánového typu)",
-          "price_single": 170,
-          "price_menu": null,
-          "allergens": "3,7,12,1a",
-          "note": null
-        },
-        {
-          "name": "SEKANÁ PEČENĚ, BRAMBOROVÁ KAŠE, OKURKOVÝ SALÁTEK",
-          "price_single": 185,
-          "price_menu": null,
-          "allergens": "1a,3,7",
+          "allergens": "1a,7,3,10",
           "note": null
         }
       ],
@@ -60,59 +46,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-16",
-      "soups": [
-        {
-          "name": "Italská tomatová s bazalkou a kapkou smetany",
-          "price": 49,
-          "allergens": "1,9",
-          "note": null
-        },
-        {
-          "name": "Kuřecí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Táborská bašta (vepřová krkovice, uzené maso, klobása), červené zelí, bramborové knedlíky",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3",
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak zapečený se šunkou, sýrem a chřestem, hranolky, masová šťáva, tatarská omáčka",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,7,10",
-          "note": null
-        },
-        {
-          "name": "Vepřový řízek Tonkatsu smažený v panko strouhance, jasmínová rýže, Pak choi salát",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3,67",
-          "note": null
-        },
-        {
-          "name": "Špagety alá carbonara, Gran moravia, petrželka",
-          "price_single": 189,
-          "price_menu": 225,
-          "allergens": "1,3,7",
-          "note": null
-        },
-        {
-          "name": "Grilovaná vepřová panenka plněná čedarem a jalapeňos, restovaná kukuřice se slaninou, americké brambory, tymiánová omáčka",
-          "price_single": 229,
-          "price_menu": null,
-          "allergens": "1,7",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-17",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
