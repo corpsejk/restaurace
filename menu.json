@@ -1,51 +1,31 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T07:16:37Z",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T05:16:08Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "soups": [
         {
-          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, VLASOVÉ NUDLE",
+          "name": "HRACHOVÁ S KLOBÁSOU",
           "price": 49,
-          "allergens": "1a,7,9",
-          "note": null
-        },
-        {
-          "name": "DÝŇOVÁ SE SMETANOU",
-          "price": 49,
-          "allergens": "1a,7",
+          "allergens": "1a,7,9,3",
           "note": null
         }
       ],
       "main_dishes": [
         {
+          "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 205,
+          "price_menu": null,
+          "allergens": "1a,3,7,12,10,9",
+          "note": null
+        },
+        {
           "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, BRAMBOROVÝ SALÁT, CITRON",
           "price_single": 195,
-          "price_menu": 225,
-          "allergens": "7,1a,12,3,10,9",
-          "note": null
-        },
-        {
-          "name": "GRILOVANÝ LOSOS SE ZELENINOU, PEČENÉ BRAMBORY GRENAILLE, STUDENÁ CITRONOVÁ OMÁČKA",
-          "price_single": 215,
-          "price_menu": 245,
-          "allergens": "1a,7,12,3,10,4",
-          "note": null
-        },
-        {
-          "name": "GRILOVANÁ VINNÁ KLOBÁSA, BRAMBOROVÁ KAŠE, NAKLÁDANÁ OKURKA",
-          "price_single": 185,
           "price_menu": null,
-          "allergens": "1a,7,3,12",
-          "note": null
-        },
-        {
-          "name": "KRŮTÍ VÝPEČKY, ČERVENÉ ZELÍ, VARIACE KNEDLÍKŮ",
-          "price_single": 195,
-          "price_menu": null,
-          "allergens": "3,7,12,1a,10",
+          "allergens": "7,1a,12,3,9,10",
           "note": null
         }
       ],
@@ -53,59 +33,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-18",
-      "soups": [
-        {
-          "name": "Čočková s uzeninou",
-          "price": 49,
-          "allergens": "1",
-          "note": null
-        },
-        {
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Pečené vykoštěné vepřové koleno, bílé kysané zelí, bramborové knedlíky s opečenou houskou, šťáva z výpeku",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3,7,9",
-          "note": null
-        },
-        {
-          "name": "Kuřecí steak Caprese s rajčaty a mozzarelou, smažené grenaille,  bazalková mayo, variace trhaných salátů, masová šťáva",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,7,9,10",
-          "note": null
-        },
-        {
-          "name": "Staročeské zapečené fleky s uzeným masem, smetanou a vejci, nakládaná okurka",
-          "price_single": 189,
-          "price_menu": 225,
-          "allergens": "1,3,7",
-          "note": null
-        },
-        {
-          "name": "Kuřecí špíz se slaninou, cuketou a paprikou, hranolky, masová šťáva, dijonská majonéza, variace trhaných salátů",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,10",
-          "note": null
-        },
-        {
-          "name": "Grilovaná vepřová panenka plněná čedarem a jalapeňos, restovaná kukuřice se slaninou, americké brambory, tymiánová omáčka",
-          "price_single": 229,
-          "price_menu": null,
-          "allergens": "1,7",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-19",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
