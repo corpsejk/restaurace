@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T05:31:10Z",
+  "updated_at": "2026-12-21T07:16:30Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -78,14 +78,14 @@
           "note": null
         },
         {
-          "name": "Pikantní flamendr, jasmínová rýže",
+          "name": "Pikantní kuřecí nudličky flamendr se zeleninou, jasmínová rýže",
           "price_single": 189,
           "price_menu": 225,
           "allergens": "1,9",
           "note": null
         },
         {
-          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, hranolky, krémová pepřová omáčka, variace trhaných salátů",
+          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, hranolky, krémová omáčka ze zeleného pepře, variace trhaných salátů",
           "price_single": 239,
           "price_menu": null,
           "allergens": "1,7",
