@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T07:16:30Z",
+  "updated_at": "2026-12-21T07:46:05Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -42,14 +42,14 @@
           "note": null
         },
         {
-          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, SALÁTEK",
+          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, SALÁTEK COLESLAW",
           "price_single": 205,
           "price_menu": null,
           "allergens": "3,7,12,1a,10",
           "note": null
         },
         {
-          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, SALÁTEK",
+          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, SALÁTEK COLESLAW",
           "price_single": 205,
           "price_menu": null,
           "allergens": "1a,3,7,10,12",
