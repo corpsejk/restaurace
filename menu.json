@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T07:46:05Z",
+  "updated_at": "2026-12-21T09:31:17Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -85,7 +85,7 @@
           "note": null
         },
         {
-          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, hranolky, krémová omáčka ze zeleného pepře, variace trhaných salátů",
+          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, steakové hranolky, krémová omáčka ze zeleného pepře, variace trhaných salátů",
           "price_single": 239,
           "price_menu": null,
           "allergens": "1,7",
