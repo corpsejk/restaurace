@@ -1,58 +1,51 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T09:31:17Z",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T05:16:07Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "soups": [
         {
           "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, SMAŽENÝ HRÁŠEK",
           "price": 49,
-          "allergens": "1a,7,9",
+          "allergens": "1a,7,9,3",
           "note": null
         },
         {
-          "name": "BUŘTGULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
-          "price": 55,
-          "allergens": "1a,7",
+          "name": "KULAJDA S VEJCEM, BRAMBOREM A HOUBAMI, KOPR",
+          "price": 49,
+          "allergens": "1a,3,7,9,12",
           "note": null
         }
       ],
       "main_dishes": [
         {
-          "name": "HOVĚZÍ SVÍČKOVÁ PEČENĚ (z falešné svíčkové), HOUSKOVÝ KNEDLÍK, BRUSINKOVÝ TERČ",
-          "price_single": 205,
+          "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, OKURKOVÝ SALÁTEK",
+          "price_single": 190,
           "price_menu": 235,
-          "allergens": "7,1a,12,3,10,9",
+          "allergens": "1a,3,7,12,10",
           "note": null
         },
         {
-          "name": "FILÍROVANÁ VEPŘOVÁ PANENKA, FAZOLKY NA SLANINĚ, PEPŘOVÁ OMÁČKA, PEČENÝ BRAMBOR",
-          "price_single": 200,
-          "price_menu": 230,
-          "allergens": "1a,7,12,3",
+          "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 205,
+          "price_menu": 220,
+          "allergens": "1a,3,7,9,10",
           "note": null
         },
         {
-          "name": "SMAŽENÉ KUŘECÍ STRIPSY V CORNFLAKES (s uzeným paprikovým kořením), BRAMBOROVÁ KAŠE, SALÁTEK COLESLAW",
+          "name": "KUŘECÍ MEDAILONKY, SÝROVÁ OMÁČKA, BRAMBOROVÉ KROKETY",
           "price_single": 195,
           "price_menu": null,
-          "allergens": "1a,7,3",
+          "allergens": "1a,3,7",
           "note": null
         },
         {
-          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, SALÁTEK COLESLAW",
+          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, OKURKOVÝ SALÁTEK",
           "price_single": 205,
           "price_menu": null,
-          "allergens": "3,7,12,1a,10",
-          "note": null
-        },
-        {
-          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, SALÁTEK COLESLAW",
-          "price_single": 205,
-          "price_menu": null,
-          "allergens": "1a,3,7,10,12",
+          "allergens": "7,1a,12,3,10",
           "note": null
         }
       ],
@@ -60,39 +53,10 @@
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-21",
-      "soups": [
-        {
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Vepřové výpečky s listovým špenátem s česnekem a smetanou, bramborové knedlíky",
-          "price_single": 195,
-          "price_menu": 230,
-          "allergens": "1,3,7,9",
-          "note": null
-        },
-        {
-          "name": "Pikantní kuřecí nudličky flamendr se zeleninou, jasmínová rýže",
-          "price_single": 189,
-          "price_menu": 225,
-          "allergens": "1,9",
-          "note": null
-        },
-        {
-          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, steakové hranolky, krémová omáčka ze zeleného pepře, variace trhaných salátů",
-          "price_single": 239,
-          "price_menu": null,
-          "allergens": "1,7",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-22",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
