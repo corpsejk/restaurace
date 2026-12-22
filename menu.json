@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated_at": "2026-12-22T08:16:07Z",
+  "updated_at": "2026-12-22T08:31:18Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
@@ -46,6 +46,13 @@
           "price_single": 205,
           "price_menu": null,
           "allergens": "7,1a,12,3,10",
+          "note": null
+        },
+        {
+          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, OKURKOVÝ SALÁTEK",
+          "price_single": 205,
+          "price_menu": null,
+          "allergens": "1a,3,7,10,12",
           "note": null
         }
       ],
