@@ -1,13 +1,68 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T05:16:07Z",
+  "updated_at": "2026-12-23T07:16:10Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
       "date": "2026-12-23",
-      "soups": [],
-      "main_dishes": [],
-      "status": "unavailable"
+      "soups": [
+        {
+          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, SMAŽENÝ HRÁŠEK",
+          "price": 49,
+          "allergens": "1a,7,9",
+          "note": null
+        },
+        {
+          "name": "BUŘTGULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
+          "price": 55,
+          "allergens": "1a,7",
+          "note": null
+        },
+        {
+          "name": "KULAJDA S VEJCEM, BRAMBOREM A HOUBAMI, KOPR",
+          "price": 49,
+          "allergens": "1a,3,7,9",
+          "note": null
+        }
+      ],
+      "main_dishes": [
+        {
+          "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
+          "price_single": 190,
+          "price_menu": null,
+          "allergens": "7,1a,12,3,10",
+          "note": null
+        },
+        {
+          "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
+          "price_single": 205,
+          "price_menu": 235,
+          "allergens": "1a,7,12,3,9,10",
+          "note": null
+        },
+        {
+          "name": "SEKANÁ PEČENĚ, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
+          "price_single": 190,
+          "price_menu": null,
+          "allergens": "1a,7,3",
+          "note": null
+        },
+        {
+          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, RAJČATOVÝ SALÁTEK",
+          "price_single": 205,
+          "price_menu": null,
+          "allergens": "3,7,12,1a,10",
+          "note": null
+        },
+        {
+          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, RAJČATOVÝ SALÁTEK",
+          "price_single": 205,
+          "price_menu": null,
+          "allergens": "1a,3,7,10,12",
+          "note": null
+        }
+      ],
+      "status": "fresh"
     },
     {
       "restaurant": "Holešovická Kozlovna",
