@@ -1,110 +1,20 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T07:46:08Z",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T05:16:09Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-23",
-      "soups": [
-        {
-          "name": "HOVĚZÍ VÝVAR S MASEM A ZELENINOU, SMAŽENÝ HRÁŠEK",
-          "price": 49,
-          "allergens": "1a,7,9",
-          "note": null
-        },
-        {
-          "name": "BUŘTGULÁŠOVÁ S BRAMBOREM (podáváme s pečivem)",
-          "price": 55,
-          "allergens": "1a,7",
-          "note": null
-        },
-        {
-          "name": "KULAJDA S VEJCEM, BRAMBOREM A HOUBAMI, KOPR",
-          "price": 49,
-          "allergens": "1a,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "HOLANDSKÝ ŘÍZEK SE SÝREM GOUDA, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
-          "price_single": 190,
-          "price_menu": null,
-          "allergens": "7,1a,12,3,10",
-          "note": null
-        },
-        {
-          "name": "ŠPANĚLSKÝ PTÁČEK Z HOVĚZÍ ROŠTĚNÉ, JASMÍNOVÁ RÝŽE/HOUSKOVÝ KNEDLÍK",
-          "price_single": 205,
-          "price_menu": 235,
-          "allergens": "1a,7,12,3,9,10",
-          "note": null
-        },
-        {
-          "name": "SEKANÁ PEČENĚ, BRAMBOROVÁ KAŠE, RAJČATOVÝ SALÁTEK",
-          "price_single": 190,
-          "price_menu": null,
-          "allergens": "1a,7,3",
-          "note": null
-        },
-        {
-          "name": "SMAŽENÝ SÝR, HRANOLKY, TATARSKÁ OMÁČKA, RAJČATOVÝ SALÁTEK",
-          "price_single": 205,
-          "price_menu": null,
-          "allergens": "3,7,12,1a,10",
-          "note": null
-        },
-        {
-          "name": "SMAŽENÝ KUŘECÍ ŘÍZEK, PEČENÝ BRAMBOR, CITRON, RAJČATOVÝ SALÁTEK",
-          "price_single": 205,
-          "price_menu": null,
-          "allergens": "1a,3,7,10,12",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-24",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-23",
-      "soups": [
-        {
-          "name": "Brokolicová s bramborem",
-          "price": 49,
-          "allergens": "1,7",
-          "note": null
-        },
-        {
-          "name": "Hovězí vývar s masem, zeleninou a nudlemi",
-          "price": 49,
-          "allergens": "1,3,7,9",
-          "note": null
-        }
-      ],
-      "main_dishes": [
-        {
-          "name": "Hovězí ořech v koprové omáčce s houskovými knedlíky",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,3,7,9",
-          "note": null
-        },
-        {
-          "name": "Smažený sýr Gouda 48%, vařené brambory, tatarská omáčka",
-          "price_single": 195,
-          "price_menu": 225,
-          "allergens": "1,3,7,10",
-          "note": null
-        },
-        {
-          "name": "Argentinský hovězí rumpsteak na grilu / úprava medium /, steakové hranolky, krémová omáčka ze zeleného pepře, variace trhaných salátů",
-          "price_single": 239,
-          "price_menu": null,
-          "allergens": "1,7",
-          "note": null
-        }
-      ],
-      "status": "fresh"
+      "date": "2026-12-24",
+      "soups": [],
+      "main_dishes": [],
+      "status": "unavailable"
     }
   ]
 }
