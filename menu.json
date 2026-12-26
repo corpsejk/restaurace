@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T05:16:03Z",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T05:16:02Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "soups": [],
       "main_dishes": [],
       "status": "unavailable"
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "soups": [],
       "main_dishes": [],
       "status": "unavailable"
