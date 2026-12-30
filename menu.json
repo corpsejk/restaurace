@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T05:16:11Z",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T05:16:07Z",
   "restaurants": [
     {
       "restaurant": "U Holiše",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "soups": [],
       "main_dishes": [],
       "status": "unavailable"
     },
     {
       "restaurant": "Holešovická Kozlovna",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "soups": [
         {
           "name": "Zelná s klobásou",
@@ -28,17 +28,17 @@
       ],
       "main_dishes": [
         {
-          "name": "Svíčková na smetaně, houskové knedlíky, brusinky",
-          "price_single": 209,
-          "price_menu": 245,
-          "allergens": "1,3,7,9,10",
+          "name": "Trhané slepice na paprice, těstoviny",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7,9",
           "note": null
         },
         {
-          "name": "Filírovaná vepřová panenka na grilu, omáčka blue cheese, pečená rajčata, americké brambory",
-          "price_single": 199,
-          "price_menu": 235,
-          "allergens": "1,7",
+          "name": "Smažený holandský řízek, bramborová kaše, rajčatový salát",
+          "price_single": 189,
+          "price_menu": 225,
+          "allergens": "1,3,7",
           "note": null
         },
         {
